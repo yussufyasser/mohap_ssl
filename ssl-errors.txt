@@ -1,0 +1,6 @@
+depth=0 CN = *.apps.prod.mohap.gov.ae
+verify error:num=18:self signed certificate
+verify return:1
+depth=0 CN = *.apps.prod.mohap.gov.ae
+verify return:1
+DONE
